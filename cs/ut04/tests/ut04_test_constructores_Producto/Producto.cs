@@ -40,6 +40,39 @@ public class Producto
 
     public double PrecioVenta {get; private set;}
 
+    public Producto(string nombre)
+    {
+        Nombre = nombre;
+        CodigoBarras = "";
+        Existencias = 0;
+        PrecioCoste = 0.0;
+        PrecioVenta = 0.0;
+    }
+    public Producto(string nombre, int existenciasIniciales)
+    {
+        Nombre = nombre;
+        CodigoBarras = "";
+        Existencias = existenciasIniciales;
+        PrecioCoste = 0.0;
+        PrecioVenta = 0.0;
+    }
+    public Producto(string nombre, string codigoBarras)
+    {
+        Nombre = nombre;
+        CodigoBarras = codigoBarras;
+        Existencias = 0;
+        PrecioCoste = 0.0;
+        PrecioVenta = 0.0;
+    }
+    public Producto(string nombre, string codigoBarras, double precioCoste)
+    {
+        Nombre = nombre;
+        CodigoBarras = codigoBarras;
+        Existencias = 0;
+        PrecioCoste = precioCoste;
+        PrecioVenta = 0.0;
+    }
+
     public void Comprar(int cantidad, double precio) // Incrementa Existencias en la cantidad indicada y establece PrecioCoste con el valor recibido en precio.
     {
         PrecioCoste = precio;
