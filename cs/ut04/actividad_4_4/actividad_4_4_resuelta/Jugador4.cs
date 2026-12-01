@@ -10,7 +10,7 @@ public class Jugador4
     public Jugador4(string nombre)
     {
         Nombre = nombre;
-        Apodo = "";
+        Apodo = nombre;
         EquipoJuega = null;
         Dorsal = 0;
     }
