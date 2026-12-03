@@ -13,7 +13,7 @@ public class Producto
         Nombre = nombre;
     }
 
-    public void Comprar(int cantidad, double precio)
+    public virtual void Comprar(int cantidad, double precio)
     {
         if (cantidad < 0)
         {
@@ -24,7 +24,7 @@ public class Producto
         PrecioCoste = precio;
     }
 
-    public double Vender(int cantidad)
+    public virtual double Vender(int cantidad)
     {
         if (cantidad < 0)
         {

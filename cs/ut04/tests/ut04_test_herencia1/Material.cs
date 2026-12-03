@@ -9,4 +9,23 @@ public class Material : Producto
     {
         CodigoBarras = codigoBarras;
     }
+
+    public override void Comprar(int cantidad, double precio)
+    {
+        base.Comprar(cantidad, precio);
+        Existencias += cantidad;
+    }
+
+    public override double Vender(int cantidad)
+    {
+        double importe = base.Vender(cantidad);
+        if (cantidad>Existencias)
+        {
+            throw new InvalidOperationException("No hay existencias suficientes.");
+        }
+        Existencias -= cantidad;
+        return importe;
+    }
+
+
 }
