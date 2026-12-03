@@ -18,6 +18,7 @@ class Program
         // ERROR porque Material no tiene DuracionMinutos
         // Console.WriteLine($"La duración de {m1.Nombre} es {m1.DuracionMinutos} min.");
         Console.WriteLine($"Al vender 2 unidades el importe de la venta es de {m1.Vender(2)}");
+        Console.WriteLine($"Las existencias tras esa venta es de {m1.Existencias}");
 
         Servicio s1 = new Servicio("Mi primer servicio",40);
         s1.Comprar(10,40);
