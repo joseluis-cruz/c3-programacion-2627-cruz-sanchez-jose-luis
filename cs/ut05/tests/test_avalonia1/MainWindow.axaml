@@ -1,0 +1,16 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="640" d:DesignHeight="480"
+        x:Class="test_avalonia1.MainWindow"
+        Title="Me llamo José Luis">
+    <StackPanel Margin="20" Spacing="10">
+        <TextBlock Text="Mi primera aplicación gráfica" FontSize="20"/>
+        <TextBlock Text="Escribe tu nombre:"/>
+        <TextBox Name="txtNombre"/>
+        <Button Content="Saludar" Click="Saludar_Click"/>
+        <CheckBox Name="chkFormal" Content="Modo formal" IsChecked="true"/>
+        <TextBlock Name="txtResultado" Text="Aquí aparecerá el saludo."/>
+    </StackPanel>
+</Window>
